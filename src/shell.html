@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Учебник по нутрициологии</title>
+<meta name="claude:search" content="Большой учебник-самоучитель по нутрициологии на русском языке: 37 глав, таблицами, схемами, тестами, калькулятором калорий и ссылками на источники. Читатель проходит главы, отмечает практику, проверяет себя тестами и заполняет личный план. Свекольный и белый цвета, иллюстрация тарелки на обложке. Nutrition textbook, self-study course, методичка.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Rubik:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f16);--ink:light-dark(#24121b,#f6ebf0);--mut:light-dark(#6b5561,#c3aab6);--beet:#7d1145;--beet2:light-dark(#7d1145,#f59bc0);--soft:light-dark(#fbeef3,#2d1823);--line:light-dark(#e8d3dc,#4a2c3b);--acc:#ffb81c;--cold:#2b6cb0;--cool:#3a9ec2;--hot:#d6402b;--ok:#3d8b40;--good:light-dark(#23692a,#8fd694);--mid:light-dark(#8a5500,#ffc95c);--no:light-dark(#b3261e,#ff9d92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.rb{font-family:Rubik,system-ui,sans-serif;line-height:1.15;font-weight:600;text-wrap:balance}
+a{color:var(--beet2)}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+.top{background:var(--beet);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;gap:12px;align-items:center;min-height:52px}
+.top a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.top .now{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px;text-align:right}
+.prog{height:4px;background:#ffffff33}.prog i{display:block;height:100%;width:0;background:var(--acc)}
+.hero{background:var(--beet);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:28px 44px}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 16px}
+.hero p{margin:0 0 20px;max-width:46ch}
+.hero svg{width:100%;height:auto;display:block}.hero svg text{font:600 15px Rubik,sans-serif;fill:#2b0a1a}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:0;border-radius:8px;background:var(--acc);color:#2b0a1a;font-weight:600;text-decoration:none;cursor:pointer}
+.home h2{font-size:28px;margin:44px 0 14px}
+.toc h3{margin:26px 0 6px;font-size:20px;color:var(--beet2)}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:28px}
+.toc a{display:flex;gap:12px;align-items:center;min-height:50px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--beet2)}
+.toc i{flex:none;width:24px;height:24px;border:2px solid var(--line);border-radius:50%;font:600 14px/20px Rubik,sans-serif;text-align:center}
+.toc .ok i{background:var(--good);border-color:var(--good);color:var(--bg)}
+#find{width:100%;min-height:50px;padding:10px 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg)}
+#hits a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}#hits small{display:block;color:var(--mut);font-size:14px}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px}
+.weeks b{display:block;font:600 22px Rubik,sans-serif;color:var(--beet2)}
+.ch{max-width:760px;margin:auto;padding:28px 16px 20px}
+.js .ch{display:none}.js .ch.on{display:block}.js .home.off{display:none}
+.ch>h2{font-size:clamp(30px,5vw,42px);line-height:1.05;margin:6px 0 16px}
+.part{color:var(--mut);font-size:15px}
+.ch h3{font-size:23px;margin:36px 0 10px}.ch h4{margin:0 0 6px;font-size:18px}
+.lead{font-size:20px;line-height:1.45}
+.cap,figcaption{font-size:14.5px;line-height:1.5;color:var(--mut)}
+sup{font-size:12px;line-height:0;white-space:nowrap}sup a{padding:4px 2px;text-decoration:none;font-weight:600}
+li{margin-block:6px}ul,ol{padding-left:22px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15.5px;line-height:1.45}
+th{text-align:left;font-family:Rubik,sans-serif;font-weight:500;border-bottom:2px solid var(--beet2);padding:8px 10px 8px 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}td:first-child{font-weight:600}
+td.y{color:var(--good);font-weight:600}td.m{color:var(--mid);font-weight:600}td.n{color:var(--no);font-weight:600}
+.ex,.study{border-radius:10px;padding:14px 18px;margin:24px 0}.ex{border:2px solid var(--beet2)}.study{border:2px solid var(--line);background:light-dark(#fff,#24141d)}.sum{background:var(--beet);color:#fff;border-radius:12px;padding:4px 20px 12px;margin:36px 0}.sum a{color:#fff}.sum h3{margin:14px 0 4px}
+.terms dt{font-weight:600;margin-top:12px}.terms dd{margin:2px 0 0}
+.ctoc{margin:18px 0;border:0}.ctoc ol{margin:0}
+aside{border-radius:10px;padding:14px 18px;margin:20px 0;background:var(--soft)}
+aside.warn{background:light-dark(#fff1cf,#3d2b08)}
+.do{background:var(--soft);border-radius:12px;padding:6px 18px 14px;margin:32px 0}.do h3{margin:12px 0 4px}
+.do label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;min-height:44px}
+input[type=checkbox]{flex:none;width:22px;height:22px;margin:2px 0;accent-color:var(--beet)}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;padding-left:42px;position:relative;margin:12px 0;min-height:30px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--beet);color:#fff;font:600 15px/28px Rubik,sans-serif;text-align:center}
+.bars{margin:16px 0}.bars div{margin:12px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:15.5px}
+.bars div::after{content:"";flex-basis:100%;height:12px;border-radius:3px;background:linear-gradient(to right,var(--beet2) var(--w),var(--soft) var(--w))}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:18px 0}
+.flow>div{position:relative;background:var(--soft);border-radius:10px;padding:12px 14px;font-size:15px}.flow p{margin:4px 0 0}.flow em{display:block;margin-top:8px;font:600 18px Rubik,sans-serif;color:var(--beet2)}
+.flow>div+div::before{content:"→";position:absolute;left:-20px;top:10px;font-weight:600;color:var(--beet2)}
+.split{display:flex;color:#fff;border-radius:8px;overflow:hidden;font-size:14px}.split div{padding:12px 10px;background:var(--beet)}.split div:nth-child(2){background:#a8326c}.split div:nth-child(3){background:var(--acc);color:#2b0a1a}.split b{display:block;white-space:nowrap;font:600 20px Rubik,sans-serif}
+figure{margin:20px 0}figure svg{width:100%;max-width:560px;height:auto;display:block;margin:auto}figure svg text:not([fill]){fill:currentColor}figure svg text{font:12px "Golos Text",sans-serif}
+.formula{background:var(--beet);color:#fff;border-radius:10px;padding:16px 18px;font:500 18px/1.6 Rubik,sans-serif}
+.calc,.plan{border:2px solid var(--beet2);border-radius:12px;padding:4px 18px 16px;margin:24px 0}.calc h3{margin-top:14px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.f label,.plan label{display:block;font-size:15px;font-weight:600}.plan label{margin:14px 0}
+.f input,.f select,textarea{display:block;width:100%;min-height:46px;margin-top:4px;padding:9px 11px;border:1.5px solid var(--mut);border-radius:8px;background:var(--bg);font-weight:400}
+#k-out{margin-top:16px}.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}.res b{display:block;font:600 25px Rubik,sans-serif;color:var(--beet2)}.res div{font-size:14.5px}
+.pack{background:#fff;color:#1c1c1c;border:2px solid #1c1c1c;border-radius:6px;padding:14px 16px;max-width:360px;margin:0 auto 10px;font-size:15px}.pack h4{display:flex;justify-content:space-between}.pack table{margin:8px 0}.pack td{padding:3px 0;border-color:#bbb;font-weight:400}.pack td+td{text-align:right}mark{background:var(--acc);color:#1c1c1c}
+.dict{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:4px 18px;font-size:15.5px}.dict b{color:var(--beet2)}
+.therm .t{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;background:var(--c);color:#fff;padding:12px 16px}.therm .t:first-child{border-radius:10px 10px 0 0}.therm b{font-family:Rubik,sans-serif}.therm figcaption{margin-top:8px}
+.fridge{border:3px solid var(--beet2);border-radius:14px;overflow:hidden}.fridge div{padding:12px 16px;border-bottom:2px solid var(--line)}.fridge div:last-child{border:0;background:var(--soft)}.fridge b{display:block}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:16px 0}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:600;min-height:44px}
+.src{margin-top:32px;font-size:15px}.src li{overflow-wrap:anywhere}
+.q{margin:18px 0 26px}.q p{font-weight:600;margin:0 0 8px}
+.q button{display:block;width:100%;text-align:left;margin:8px 0;background:var(--bg);color:var(--ink);border:1.5px solid var(--mut);font-weight:400}
+.q button.r{background:light-dark(#dff2df,#1d3d20);border-color:var(--good)}.q button.w{background:light-dark(#fde2de,#4a1a15);border-color:var(--no)}.q button:disabled{cursor:default}
+.q .e{font-weight:400;color:var(--mut);font-size:15.5px}
+.nav{max-width:760px;margin:auto;padding:16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}.nav a.pv{align-self:center;padding:10px 0}
+.js .nav.off{display:none}
+.foot{background:var(--beet);color:#fff;margin-top:48px;padding-block:28px;font-size:15px}.foot p{max-width:75ch}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:12px;padding-bottom:28px}.hero svg{max-width:400px;margin:auto}.flow{grid-template-columns:minmax(0,1fr);gap:24px}.flow>div+div::before{content:"↓";left:14px;top:-24px}}
+@media(max-width:600px){.cols{grid-template-columns:1fr}.therm .t{grid-template-columns:105px minmax(0,1fr)}.split{font-size:12.5px}.split div{padding:10px 5px}.split b{font-size:15px}
+.stack thead{display:none}.stack tr{display:block;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td:first-child{font:600 17px Rubik,sans-serif}.stack td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--mut);font-weight:400}.stack td:empty{display:none}}
+@media print{.top,.nav,.quiz{display:none}.js .ch{display:block}}
+</style></head><body>
+<header class="top"><div class="wrap"><a href="#home" class="rb">Оглавление</a><span class="now" id="now"></span></div><div class="prog"><i id="bar"></i></div></header>
+<main>
+<div class="home" id="homev">
+<div class="hero"><div class="wrap"><div><h1>Учебник по нутрициологии</h1><p>Половина тарелки овощи и фрукты, четверть цельные крупы, четверть белок. {{NCH}} глав объясняют почему, учат рассчитать рацион себе и семье и готовят к работе с клиентами.</p><a class="btn" id="go" href="#evidence">Начать с первой главы</a></div>
+<svg viewBox="0 0 440 400" role="img" aria-label="Тарелка: половина овощи и фрукты, четверть крупы, четверть белок, рядом стакан воды"><defs><clipPath id="pc"><circle cx="200" cy="205" r="148"/></clipPath></defs>
+<ellipse cx="212" cy="222" rx="186" ry="182" fill="#5a0a30"/><circle cx="200" cy="205" r="184" fill="#fff"/><circle cx="200" cy="205" r="158" fill="#f1e3e9"/>
+<g clip-path="url(#pc)"><rect x="50" y="50" width="150" height="310" fill="#8cc152"/><rect x="200" y="50" width="160" height="155" fill="#e8b45a"/><rect x="200" y="205" width="160" height="160" fill="#f58a6b"/>
+<g fill="#4e8f2f"><circle cx="110" cy="130" r="26"/><circle cx="138" cy="112" r="24"/><circle cx="146" cy="142" r="26"/><circle cx="118" cy="154" r="20"/></g><rect x="122" y="154" width="18" height="34" rx="6" fill="#b9d98a"/>
+<g fill="#d6262f"><circle cx="92" cy="250" r="25"/><circle cx="146" cy="290" r="27"/></g><g fill="#fff" opacity=".45"><circle cx="84" cy="241" r="6"/><circle cx="137" cy="280" r="7"/></g>
+<g fill="#ff8a1f"><circle cx="158" cy="226" r="17"/><circle cx="112" cy="318" r="16"/><circle cx="176" cy="250" r="13"/></g><g fill="#ffb46b"><circle cx="158" cy="226" r="7"/><circle cx="112" cy="318" r="6"/><circle cx="176" cy="250" r="5"/></g>
+<g fill="#a86f1d" id="grains"></g>
+<path d="M214 268q52-42 112-10q-12 48-64 58q-42 4-48-48z" fill="#ffb59c"/><g stroke="#f07a58" stroke-width="4" fill="none"><path d="M232 262q12 24 8 48M258 248q14 30 6 64M286 246q12 26 0 58"/></g></g>
+<path d="M200 57V353M200 205H348" stroke="#fff" stroke-width="6"/>
+<g><rect x="50" y="188" width="144" height="28" rx="6" fill="#fff"/><text x="122" y="207" text-anchor="middle">½ овощи, фрукты</text><rect x="216" y="166" width="108" height="28" rx="6" fill="#fff"/><text x="270" y="185" text-anchor="middle">¼ крупы</text><rect x="216" y="214" width="108" height="28" rx="6" fill="#fff"/><text x="270" y="233" text-anchor="middle">¼ белок</text></g>
+<g><path d="M376 26h54l-7 96q-20 8-40 0z" fill="#fff" opacity=".3"/><path d="M379 56h48l-5 63q-19 7-38 0z" fill="#8fd3ee"/><path d="M376 26h54l-7 96q-20 8-40 0z" fill="none" stroke="#fff" stroke-width="3"/></g></svg></div></div>
+<div class="wrap">
+<h2>Поиск</h2><input id="find" type="search" placeholder="Например: железо, кето, ферритин" aria-label="Поиск по учебнику"><div id="hits"></div>
+<nav class="toc" id="toc"><h2>Оглавление</h2></nav>
+<h2>Как заниматься</h2>
+<div class="weeks"><div><b>Прочитать</b>Одна глава занимает около получаса. Весь текст, {{NCH}} глав, это примерно {{HOURS}} часов вдумчивого чтения.</div><div><b>Разобрать</b>Пересчитайте примеры сами и ответьте на вопросы для размышления, не открывая ответ.</div><div><b>Сделать</b>Задания в конце главы: дневник, расчёты, покупки, готовка. На них уходит больше всего времени.</div><div><b>Повторить</b>Пройдите тест сразу и ещё раз через неделю. Всего в книге {{NQ}} вопросов.</div></div>
+<p>Расписание на 24 недели с часами чтения, практики и повторения есть в главе <a href="#myplan">«Личный план и дневник»</a>. Если учитесь только для себя, часть о работе с клиентами можно не читать.</p>
+<h2>Итоговый тест</h2><p>30 случайных вопросов из всех глав. Хороший результат: 24 и больше.</p><button id="exam" type="button">Начать тест</button><div id="exq"></div>
+<h2>Как проверялись факты</h2>
+<ul><li>Основные цифры снабжены ссылкой: маленький номер после фразы открывает источник. Всего использовано {{NSRC}} источников: EFSA, ВОЗ, Cochrane, научные обзоры, чешские законы и ведомства.</li><li>Значительную часть научных статей проверяли по аннотациям, а не по полным текстам.</li><li>Там, где источники расходятся или данные слабые, это сказано прямо.</li><li>Советы без номера, примеры меню и учебные случаи составлены для этого учебника на основе общих принципов.</li><li>Дата проверки: декабрь 2026. Законы и правила страховых меняются, сверяйте их перед применением.</li></ul>
+</div></div>
+<!--BODY-->
+<div class="nav off" id="nav"><a class="pv" id="pv"></a><button id="done" type="button"></button></div>
+</main>
+<footer class="foot"><div class="wrap"><p>Учебник предназначен для здоровых взрослых и даёт общие знания. Он не заменяет врача. При болезни, беременности, приёме лекарств или тревожных симптомах обратитесь к специалисту. Экстренная помощь в Чехии: 112 или 155.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),Q=/*QUIZ*/;
+let mem={};try{mem=JSON.parse(localStorage.getItem('nutri1')||'{}')}catch(e){}
+mem.done??={};mem.chk??={};mem.f??={};
+const save=()=>{try{localStorage.setItem('nutri1',JSON.stringify(mem))}catch(e){}};
+document.documentElement.classList.add('js');
+const chs=[...document.querySelectorAll('.ch')];
+chs.forEach((s,i)=>{const h=document.createElement('h2');h.textContent=s.dataset.t;const p=document.createElement('div');p.className='part';p.textContent=`${s.dataset.p}, глава ${i+1} из ${chs.length}`;s.prepend(p,h);
+ const W=s.textContent.split(/\s+/).length;p.textContent+=`, вдумчивое чтение около ${Math.max(5,Math.round(W/100/5)*5)} минут`;const hs=[...s.querySelectorAll(':scope>h3')];if(hs.length>5){const t=document.createElement('details');t.className='ctoc';const m=document.createElement('summary');m.textContent='Содержание главы';const o=document.createElement('ol');hs.forEach(x=>{const l=document.createElement('li'),b=document.createElement('a');b.href='#'+s.id;b.textContent=x.textContent;b.onclick=e=>{e.preventDefault();x.scrollIntoView()};l.append(b);o.append(l)});t.append(m,o);(s.querySelector('.lead')||h).after(t)}
+ s.querySelectorAll('.do input').forEach((c,j)=>{const k=s.id+'-'+j;c.id='c-'+k;c.checked=!!mem.chk[k];c.onchange=()=>{mem.chk[k]=c.checked;save()}});
+ const z=s.querySelector('.quiz');if(z)quiz(z,Q[s.id])});
+document.querySelectorAll('.stack').forEach(t=>{const H=[...t.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=H[i]))});
+function mix(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function quiz(box,qs){let n=0,ok=0;box.replaceChildren();const sum=document.createElement('p');sum.className='rb';sum.setAttribute('role','status');
+ qs.forEach(q=>{const d=document.createElement('div');d.className='q';const p=document.createElement('p');p.textContent=q.q;d.append(p);const bs=mix(q.o).map(o=>{const b=document.createElement('button');b.type='button';b.textContent=o;b.onclick=()=>{n++;const r=o===q.o[0];if(r)ok++;bs.forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add('r')});if(!r)b.classList.add('w');const e=document.createElement('p');e.className='e';e.textContent=(r?'Верно. ':'Неверно. ')+q.e;d.append(e);if(n===qs.length)sum.textContent=`Результат: ${ok} из ${qs.length}`};return b});d.append(...bs);box.append(d)});box.append(sum)}
+$('exam').onclick=()=>{quiz($('exq'),mix(Object.values(Q).flat()).slice(0,30));$('exam').textContent='Новый набор вопросов'};
+const part={};chs.forEach(s=>(part[s.dataset.p]??=[]).push(s));
+const names={'Основа':'Основа: как всё устроено','Практика':'Практика: еда каждый день','Семья':'Семья: питание по возрасту','Здоровье':'Здоровье и привычки','Работа':'Работа с клиентами'};
+function toc(){$('toc').querySelectorAll('h3,ol').forEach(e=>e.remove());for(const k in part){const h=document.createElement('h3');h.textContent=names[k];const o=document.createElement('ol');part[k].forEach(s=>{const l=document.createElement('li'),a=document.createElement('a'),i=document.createElement('i');l.style.margin=0;a.href='#'+s.id;if(mem.done[s.id]){a.className='ok';i.textContent='✓'}a.append(i,s.dataset.t);l.append(a);o.append(l)});$('toc').append(h,o)}
+ const c=chs.filter(s=>mem.done[s.id]).length;$('bar').style.width=c/chs.length*100+'%';const nx=chs.find(s=>!mem.done[s.id]);if(mem.pos){const s=chs.find(s=>s.id===mem.pos.id);if(s&&!mem.done[s.id]){$('go').href='#'+s.id;$('go').textContent='Продолжить: '+s.dataset.t;return c}}if(c&&nx){$('go').href='#'+nx.id;$('go').textContent='Продолжить: '+nx.dataset.t}return c}
+function show(){const id=location.hash.slice(1),i=chs.findIndex(s=>s.id===id),cur=chs[i];chs.forEach(s=>s.classList.toggle('on',s===cur));$('homev').classList.toggle('off',!!cur);$('nav').classList.toggle('off',!cur);const c=toc();
+ if(cur){$('now').textContent=cur.dataset.t;const p=chs[i-1];$('pv').textContent=p?'← '+p.dataset.t:'← Оглавление';$('pv').href='#'+(p?p.id:'home');const nx=chs[i+1];$('done').textContent=nx?'Прочитано, дальше: '+nx.dataset.t:'Прочитано, к итоговому тесту';$('done').onclick=()=>{mem.done[id]=1;save();location.hash=nx?nx.id:'home'}}
+ else $('now').textContent=`Пройдено ${c} из ${chs.length}`;scrollTo(0,0);if(cur&&mem.pos?.id===id)setTimeout(()=>scrollTo(0,mem.pos.y),60)}
+let tm;addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{const id=location.hash.slice(1);if(chs.some(s=>s.id===id)){mem.pos={id,y:scrollY};save()}},400)},{passive:true})
+addEventListener('hashchange',show);
+$('find').oninput=()=>{const v=$('find').value.trim().toLowerCase();$('hits').replaceChildren();if(v.length<3)return;let n=0;chs.forEach(s=>{const t=s.textContent.replace(/\s+/g,' '),i=t.toLowerCase().indexOf(v);if(i<0)return;n++;const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;const m=document.createElement('small');m.textContent='…'+t.slice(Math.max(0,i-50),i+90)+'…';a.append(m);$('hits').append(a)});if(!n)$('hits').textContent='Ничего не найдено. Попробуйте начало слова.'};
+const K=['k-sex','k-age','k-h','k-w','k-pal','k-goal'],PL=[...document.querySelectorAll('#plan textarea')].map(e=>e.id);
+function calc(){const[s,a,h,w,p,g]=K.map(i=>i==='k-sex'?$(i).value:+$(i).value),o=$('k-out');if(a<18){o.textContent='Калькулятор рассчитан на взрослых от 18 лет. Для детей смотрите таблицу в главе о детском питании.';return}
+ if(!(a<=100&&h>=130&&h<=230&&w>=35&&w<=300)){o.textContent='Проверьте возраст, рост и вес.';return}
+ const r=10*w+6.25*h-5*a+(s==='m'?5:-161),t=r*p,b=w/(h/100)**2,low=g<0&&b<18.5,k=low?t:t*(g<0?.85:g>0?1.1:1),ref=b>30?25*(h/100)**2:w,pr=g>0?[1.6,2]:g<0&&!low?[1.2,1.6]:[.83,1.2],f=x=>Math.round(x/10)*10;
+ const R=[[f(r)+' ккал','обмен покоя'],[f(t)+' ккал','поддержание веса'],[f(k)+' ккал','ваша цель'],[Math.round(ref*pr[0])+'–'+Math.round(ref*pr[1])+' г','белок в день'],[b.toFixed(1).replace('.',','),'ИМТ']];
+ o.innerHTML='<div class="res">'+R.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')+'</div>';let m='';
+ if(low)m='ИМТ ниже 18,5: снижать вес не следует. Обсудите это с врачом.';else if(g<0&&b<25)m='Ваш ИМТ в пределах нормы. Подумайте, нужно ли снижение веса.';else if(k<1200)m='Меньше 1200 ккал: такой рацион применяют только под наблюдением специалиста.';else if(b>30)m='При ИМТ выше 30 белок рассчитан на вес, соответствующий ИМТ 25.';
+ if(m){const p2=document.createElement('p');p2.textContent=m;p2.style.fontWeight=600;o.append(p2)}}
+[...K,...PL].forEach(i=>{if(mem.f[i]!=null)$(i).value=mem.f[i];$(i).addEventListener('input',()=>{mem.f[i]=$(i).value;save();if(K.includes(i))calc()})});calc();
+$('pl-copy').onclick=async()=>{const t=PL.map(i=>$(i).parentElement.firstChild.textContent+'\n'+($(i).value||'не заполнено')).join('\n\n');try{await navigator.clipboard.writeText(t);$('pl-msg').textContent=' Скопировано'}catch(e){$('pl-msg').textContent=' Не удалось скопировать, выделите текст вручную'}};
+let d='';for(const[x0,k]of[[25,10],[215,5]])for(let i=0;i<100;i++)d+=`<circle cx="${x0+i%10*11}" cy="${8+Math.floor(i/10)*11}" r="4" fill="${i<k?'var(--no)':'var(--line)'}"/>`;$('dots').innerHTML=d;
+d='';for(let i=0;i<46;i++){const x=212+i*37%130,y=66+i*53%96;d+=`<ellipse cx="${x}" cy="${y}" rx="6" ry="3.4" transform="rotate(${i*47%180} ${x} ${y})"/>`}$('grains').innerHTML=d;
+const X=y=>42+y*88,Y=k=>18+k*4.6,L=[];for(let y=0;y<=3;y+=.1)L.push(X(y)+' '+Y(10*(1-Math.exp(-(y*(.693+.1525*(y-1)))))));
+$('hallc').innerHTML=[0,10,20,30].map(k=>`<line x1="42" x2="306" y1="${Y(k)}" y2="${Y(k)}" stroke="var(--line)"/><text x="36" y="${Y(k)+4}" text-anchor="end">${k?'−'+k:0}</text>`).join('')+[0,1,2,3].map(y=>`<text x="${X(y)}" y="202" text-anchor="middle">${y?y+' г.':'старт'}</text>`).join('')+`<path d="M${X(0)} ${Y(0)}L${X(3)} ${Y(34.1)}" stroke="var(--mut)" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/><path d="M${L.join('L')}" stroke="var(--beet2)" stroke-width="4" fill="none"/><text x="188" y="146" text-anchor="end">«7700 ккал = 1 кг»</text><text x="306" y="${Y(9.5)-8}" text-anchor="end">реалистично, кг</text>`;
+const st=[[0,.2,0],[.2,.4,2],[.4,1.3,3],[1.3,1.45,1],[1.45,1.8,2],[1.8,2.6,3],[2.6,2.95,1],[2.95,3.6,2],[3.6,3.9,3],[3.9,4.5,1],[4.5,5.4,2],[5.4,6.1,1],[6.1,6.8,2],[6.8,7.5,1]],sx=h=>76+h*34,sy=l=>18+l*32;let pt='';st.forEach(([a,b,l])=>pt+=`${pt?'L':'M'}${sx(a)} ${sy(l)}L${sx(b)} ${sy(l)}`);
+$('hyp').innerHTML=['Бодрств.','REM','Неглубокий','Глубокий'].map((t,i)=>`<text x="70" y="${sy(i)+4}" text-anchor="end">${t}</text>`).join('')+`<path d="${pt}" stroke="var(--mut)" stroke-width="2" fill="none"/>`+st.filter(s=>s[2]%2).map(([a,b,l])=>`<line x1="${sx(a)}" x2="${sx(b)}" y1="${sy(l)}" y2="${sy(l)}" stroke="${l===1?'var(--acc)':'var(--beet2)'}" stroke-width="8"/>`).join('')+[0,2,4,6].map(h=>`<text x="${sx(h)}" y="144" text-anchor="middle">${h} ч</text>`).join('');
+show();
+}</script></body></html>
